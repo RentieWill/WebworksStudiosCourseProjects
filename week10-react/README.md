@@ -75,7 +75,6 @@ In Week 8, I used JavaScript to find elements and change the DOM directly. React
 - [x] I used React event handling
 - [x] I used native buttons for filters
 - [x] `node_modules` is not included in the project
-- [x] `dist` is not included in the project
 - [x] My README is complete
 - [x] I committed and pushed the completed project
 
