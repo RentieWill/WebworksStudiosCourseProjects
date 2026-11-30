@@ -7,7 +7,7 @@
 ## Implementation decisions
 My goal for this build is to keep the site close to my Module 11 design and make it easy for visitors to find programs and news. I plan to use editable WordPress blocks so staff can update the site without changing code.
 
-- Global styles: (See Evidence)
+- Global styles: (See Evidence and Build)
 - Shared structure: Home, Programs, News and About, in that order. The plan is to use a shared header and footer across the site, with the approved contact information in the footer.
 - Branded pattern: Southtown Callout. I will use an unsynced pattern so Programs and About can have different approved text and buttons. Programs links to News and About links to Programs. 
 
