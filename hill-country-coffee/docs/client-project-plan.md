@@ -3,8 +3,8 @@
 **WebWorks Studio**  
 **Week 13: Kick Off the Client Project — Discovery & Planning**
 
-**Student:** [Will Rentie IV]  
-**Date:** November 27, 2026
+**Student:** [Your Name]  
+**Date:** November 28, 2026
 
 > This is a discovery and planning document. It uses only the supplied client brief, personas, approved content, and asset notes. Missing client facts are recorded as dependencies, assumptions, or open questions, not invented.
 
@@ -451,7 +451,7 @@ Before Hill Country Coffee can be considered complete:
 3. **Menu detail and assets:** Will the client provide prices, descriptions, and dietary/allergen information, and will the logo and photography be instructor-supplied? *Assumption:* the MVP uses category and item names only, and uses only supplied assets.
 4. **Deployment:** Which hosting method is the course-approved workflow for the final site? *Assumption:* the instructor will specify it; the plan does not depend on any one host.
 
-
+Unanswered questions are not turned into invented facts.
 
 ---
 
