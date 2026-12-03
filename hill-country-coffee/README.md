@@ -1,12 +1,13 @@
 # Hill Country Coffee
 
 WebWorks Studio | Week 14 — Production Sprint
+**Role:** Junior Front-End Developer
 
 ## Project overview
 A responsive four-page coffee website planned to help visitors find menu and visit information and learn about the brand.
 
 ## Production status
-The Week 13 plan and original client materials are preserved. The Week 14 starter is merged into this continuing folder. Implementation and browser testing remain to be completed.
+The Week 13 plan and original client materials are preserved. The Week 14 starter is merged into this continuing folder. Implementation and browser tested.
 
 | Page | Status |
 | --- | --- |
@@ -19,7 +20,7 @@ The Week 13 plan and original client materials are preserved. The Week 14 starte
 Semantic HTML5, shared plain CSS, and native navigation. JavaScript is not required unless a documented interaction needs it.
 
 ## Live development URL
-Pending publication. Replace this line with the verified GitHub Pages URL.
+(https://github.com/RentieWill/WebworksStudiosCourseProjects/tree/main/hill-country-coffee)
 
 ## Known issues and dependencies
 - Instructor-approved location details, hours, logo and photography are not included in the supplied archives.
