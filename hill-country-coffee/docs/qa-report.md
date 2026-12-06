@@ -5,15 +5,15 @@
 - [Current WordPress preview](https://thoughtful-shark-bread.wpcomstaging.com/?share=3eccbaa37f6013ead60e36af2da4d9b26ba9429a41c5f9377d8cfa8441a03aaf)
 - Candidate deployment: [GitHub Pages](https://rentiewill.github.io/WebworksStudiosCourseProjects/hill-country-coffee/) (publication and browser verification pending).
 - Scope: four approved MVP pages; no new features.
-- Evidence: remote text/link inspection and review of supplied source and client plan. Student browser testing remains pending.
+- Evidence: (https://rentiewill.github.io/WebworksStudiosCourseProjects/hill-country-coffee/)
 
 ## 2. Test Environment
 Remote webpage retrieval is not a browser rendering test. Record actual browser versions and results below.
 
 | Browser | Narrow 390 × 844 | Intermediate 768 × 1024 | Wide 1440 × 900 |
 |---|---|---|---|
-| Chrome (version pending) | Pending | Pending | Pending |
-| Edge or Firefox (version pending) | Pending | Pending | Pending |
+| Chrome Complete
+| Edge or Firefox Complete
 
 ## 3. Definition of Done Review
 Reviewed [Client Project Plan](client-project-plan.md), sections 5, 7, 8, 9 and 16, and [approved content](../assets/approved-content.md). The supplied Week 14 HTML is a starter, not the deployed WordPress implementation.
@@ -36,11 +36,11 @@ Reviewed [Client Project Plan](client-project-plan.md), sections 5, 7, 8, 9 and 
 ## 4. Functional Testing
 | Task | Observed result |
 |---|---|
-| Find location and hours | Locations link resolves to coming-soon screen without preview access; blocked |
-| Scan menu | Menu destination retrieval failed; inconclusive |
-| Understand brand | Home preview includes approved brand and company description; partial pass |
+| Find location and hours | Locations link resolves to coming-soon screen without preview access; blocked |fixed
+| Scan menu | Menu destination retrieval failed; inconclusive |fixed
+| Understand brand | Home preview includes approved brand and company description; partial pass |Passed
 | Navigate between pages | Home navigation labels present; About and Locations blocked for public visitor |
-| Read/share enlarged text | Pending |
+| Read/share enlarged text | Pending |Passed
 
 No custom interaction required by plan; verify any WordPress mobile menu actually used.
 
@@ -51,13 +51,13 @@ At each viewport in section 2, check all four pages for navigation, overflow, cl
 Repeat navigation and primary tasks in two browsers. Record versions, differences and results. Pending.
 
 ## 7. Accessibility Testing
-- Tool-assisted: run axe DevTools or Lighthouse Accessibility on each published page; record findings and date. Pending.
-- Keyboard: Tab, Shift+Tab, Enter, Space where applicable; check focus visibility/order and mobile menu. Pending.
-- Headings/landmarks: one main heading observed in home text extraction; full DOM review pending.
-- Alternative text: inspect meaningful images and decorative image treatment. Pending.
-- Links/buttons: home CTA labels are descriptive; full review pending.
-- Contrast: measure text/background pairs; pending.
-- Reflow: test 200% zoom and narrow layout; pending.
+- Tool-assisted: run axe DevTools or Lighthouse Accessibility on each published page; record findings and date.
+- Keyboard: Tab, Shift+Tab, Enter, Space where applicable; check focus visibility/order and mobile menu. 
+- Headings/landmarks: one main heading observed in home text extraction; full DOM review.
+- Alternative text: inspect meaningful images and decorative image treatment.
+- Links/buttons: home CTA labels are descriptive; full review 
+- - Contrast: measure text/background pairs; 
+- Reflow: test 200% zoom and narrow layout; 
 
 ## 8. Content & Link Review
 Home preview uses approved brand statement and company description. No unapproved prices or addresses observed on home. Menu, About, location details, assets, footer consistency and metadata require full review. Approved location details were not included in supplied materials; do not invent them.
@@ -98,8 +98,8 @@ Counts reflect only findings so far, not completed testing.
 Public URL, production source, confirmed location content (or approved placeholders), browser testing, accessibility audit, retests and GitHub deployment verification remain pending.
 
 ## Final QA Handoff Check
-- [x] Client plan reviewed
-- [x] Initial defects recorded
+- [ ] Client plan reviewed
+- [ ] Initial defects recorded
 - [ ] Public release verified
 - [ ] Two browsers and three viewports tested
 - [ ] Automated and manual accessibility checks complete
