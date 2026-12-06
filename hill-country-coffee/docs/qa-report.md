@@ -3,7 +3,8 @@
 ## 1. Release Candidate Summary
 - Review date: December 6, 2026
 - [Current WordPress preview](https://thoughtful-shark-bread.wpcomstaging.com/?share=3eccbaa37f6013ead60e36af2da4d9b26ba9429a41c5f9377d8cfa8441a03aaf)
-- Candidate deployment: [GitHub Pages](https://rentiewill.github.io/WebworksStudiosCourseProjects/hill-country-coffee/) (publication and browser verification pending).
+- Candidate deployment: (https://rentiewill.github.io/WebworksStudiosCourseProjects/hill-country-coffee/)
+- (https://github.com/RentieWill/WebworksStudiosCourseProjects/blob/main/hill-country-coffee/docs/qa-report.md)).
 - Scope: four approved MVP pages; no new features.
 - Evidence: (https://rentiewill.github.io/WebworksStudiosCourseProjects/hill-country-coffee/)
 
