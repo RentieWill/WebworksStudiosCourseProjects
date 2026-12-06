@@ -1,0 +1,7 @@
+/*
+Theme Name: Hill Country Coffee
+Version: 1.0
+Requires at least: 6.6
+Text Domain: hill-country-coffee
+*/
+.coffee-header{padding:1.25rem clamp(1rem,5vw,4rem);border-bottom:1px solid #c9b9a5;background:#fff}.coffee-header .wp-block-site-title{font-weight:700;font-size:1.25rem}.coffee-header a{text-decoration:none}.coffee-footer{background:#34241c;color:#fff;padding:2rem 1rem;margin-top:3rem}.coffee-footer a{color:#fff}main.wp-block-group{padding-block:2rem 3rem}.coffee-hero{background:#e9dbc8;padding:clamp(1.5rem,5vw,4rem);border-radius:12px}.coffee-hero h1{font-size:clamp(2.2rem,5vw,4rem);margin-top:0}.coffee-menu{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.coffee-card{background:#fff;padding:1.4rem;border:1px solid #d9cbb9;border-radius:10px}.coffee-card h2{font-size:1.4rem}a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px} .wp-block-navigation a{padding:.35rem 0} @media(max-width:700px){.coffee-header{align-items:flex-start!important;flex-direction:column}.wp-block-navigation__container{gap:1rem!important}}
